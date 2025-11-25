@@ -1,0 +1,6 @@
+streamlit==1.38.0
+pymongo==4.15.4
+pandas==2.3.3
+reportlab==4.4.5
+python-dotenv==1.2.1
+dnspython==2.8.0
